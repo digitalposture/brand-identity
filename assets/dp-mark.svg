@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 360" role="img" aria-labelledby="title desc">
+<title id="title">Digital Posture original emblem</title><desc id="desc">Navy central circle, pale blue side forms, three upward arrows and three plain lower stems.</desc>
+<g stroke="#c5cbd1" stroke-width="1">
+<path fill="#cbd2d8" d="M92 112 C55 112 27 143 27 180 C27 217 55 248 92 248 C76 228 68 205 68 180 C68 155 76 132 92 112Z"/>
+<path fill="#cbd2d8" d="M268 112 C305 112 333 143 333 180 C333 217 305 248 268 248 C284 228 292 205 292 180 C292 155 284 132 268 112Z"/>
+</g>
+<circle cx="180" cy="180" r="72" fill="#062b61"/>
+<g fill="#062b61"><path d="M166 90V35H149L180 0L211 35H194V90Z"/><path d="M169 252H191V326H169Z"/></g>
+<g fill="#dce3e8" stroke="#aeb8c2" stroke-width="1.5">
+<path d="M77 112V55H61L88 20L115 55H99V112Z"/>
+<path d="M261 112V55H245L272 20L299 55H283V112Z"/>
+<rect x="76" y="248" width="23" height="42" rx="5"/><rect x="261" y="248" width="23" height="42" rx="5"/>
+</g>
+</svg>
